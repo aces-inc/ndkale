@@ -44,7 +44,7 @@ test = [
     "MarkupSafe==3.0.3",
     "Jinja2==3.1.6",
     "zipp==3.23.0",
-    "ecdsa==0.19.1",
+    "ecdsa==0.19.2",
 ]
 
 [tool.setuptools.dynamic]
@@ -60,6 +60,6 @@ dev = [
     "MarkupSafe==3.0.3",
     "Jinja2==3.1.6",
     "zipp==3.23.0",
-    "ecdsa==0.19.1",
+    "ecdsa==0.19.2",
     "cryptography>=46.0.2",
 ]
